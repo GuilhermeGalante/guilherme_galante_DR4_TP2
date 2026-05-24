@@ -1,0 +1,62 @@
+.ibge-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 480px;
+}
+
+.ibge-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.ibge-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.ibge-result {
+  padding: 0.85rem 1rem;
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  font-size: 0.95rem;
+  color: var(--color-text);
+}
+
+.ibge-municipality-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  padding: 0.5rem;
+  background: var(--color-background);
+}
+
+.ibge-municipality-item {
+  padding: 0.4rem 0.75rem;
+  border-radius: 5px;
+  font-size: 0.875rem;
+  color: var(--color-text);
+  background: white;
+  border: 1px solid transparent;
+}
+
+.ibge-municipality-item:hover {
+  border-color: var(--color-border);
+}
+
+.ibge-loading {
+  text-align: center;
+  color: var(--color-text-muted);
+  padding: 1rem;
+  font-size: 0.9rem;
+}

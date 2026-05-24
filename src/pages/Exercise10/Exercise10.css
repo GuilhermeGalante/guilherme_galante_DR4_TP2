@@ -1,0 +1,49 @@
+.filter-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.filter-count {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.people-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  max-height: 450px;
+  overflow-y: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  padding: 0.5rem;
+  background: var(--color-background);
+}
+
+.people-item {
+  padding: 0.5rem 0.75rem;
+  border-radius: 5px;
+  background: white;
+  border: 1px solid transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  transition: border-color 0.1s;
+}
+
+.people-item:hover {
+  border-color: var(--color-border);
+}
+
+.people-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.people-job {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,41 @@
+.factorial-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.factorial-input-row {
+  max-width: 400px;
+}
+
+.factorial-result {
+  padding: 1.25rem 1.5rem;
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+}
+
+.factorial-equation {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.factorial-label {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.factorial-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  word-break: break-all;
+}
+
+.factorial-error {
+  color: var(--color-danger);
+  font-size: 0.9rem;
+}
